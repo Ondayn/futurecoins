@@ -12,6 +12,21 @@ consequences of your protocol and monetary decisions unfold.
 > forecast, and not investment advice. Every simulated number is labelled *model* in the
 > interface.
 
+## Update Frequency
+
+**This project is not dead, just on hold.**
+
+Most of the projects on this profile were made, with vibe coding, for hackathons and GHW challenges.
+I'm currently studying, and though vibe coding make things faster, it's really important for me to learn how to code the hard way. So, for now, this project is on hold because I'm focusing on learning, strengthening my fundamentals and working on my own manual coding projects rather than depending on AI-assisted development.
+
+You may notice that my profile contains several repositories with similar structures. I often create new projects because from what I've understood, reusing old code or materials is not allowed or doesn't meet the requirements of some challenges. So, that's why there are various projects at different stages of completion. I'll get back to each of them when I have the time and feel ready. But for now, my main focus is really on learning and my own coding projects. That's why you won't see frequent updates.
+
+If you want to contribute, fork the project, or share feedback, feel free!
+
+I'll update things when my priorities shift and I'm ready to give it more attention.
+
+Thanks for stopping by, feedback are always appreciated and happy coding!
+
 ## What you can do
 
 - **Design a currency.** Consensus mechanism, block time, initial supply, supply cap,
